@@ -1,0 +1,22 @@
+""write the program to execute the decimal values.
+
+Input Format
+
+input consists of float
+Constraints
+
+No Constraints
+
+Output Format
+
+execute the float values depends on the sample ouput.""
+
+from decimal import Decimal, ROUND_HALF_UP
+program:
+
+n = Decimal(input().strip())
+
+for pattern in ["0.00001", "0.0001", "0.001", "0.01", "0.1"]:
+    print(n.quantize(Decimal(pattern), rounding=ROUND_HALF_UP))
+
+print(int(n))
